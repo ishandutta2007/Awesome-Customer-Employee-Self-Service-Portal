@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[ServiceNow Employee Center](https://servicenow.com)**  
-
-  Unified enterprise employee self-service portal consolidating IT support, HR service delivery, workplace requests, approvals, and AI virtual agent resolution in one hub.
-
-
-
-- **[Oracle Self-Service Portal (Oracle Cloud HCM & CX)](https://oracle.com)**  
-
-  Enterprise employee and customer self-service suite enabling workers to manage benefits, payroll, and HR requests while giving customers 24/7 support and account portals.
-
-
-
-- **[Zendesk Help Center (Guide & Messaging)](https://zendesk.com)**  
-
-  Leading customer self-service knowledge base, community forum, and AI-powered ticket portal designed to deflect common inquiries and streamline support requests.
-
-
-
-- **[Atlassian Jira Service Management & Confluence](https://atlassian.com)**  
-
-  Integrated IT and enterprise service desk portal backed by Confluence knowledge bases, automated approval workflows, and conversational Slack/Teams request intake.
-
-
-
-- **[Intercom Help Center & Fin AI](https://intercom.com)**  
-
-  Modern customer support portal and in-app messenger pairing structured help articles with generative AI resolution agents grounded in verified documentation.
-
-
-
-- **[Freshdesk Support Portal](https://freshworks.com)**  
-
-  Customizable customer self-service portal featuring branded knowledge bases, community forums, ticket status tracking, and automated self-service bots.
-
-
-
-- **[Help Scout Docs & Beacon](https://helpscout.com)**  
-
-  Clean, embeddable customer help center and contextual self-service widget (`Beacon`) surfacing relevant articles and contact forms inside web applications.
-
-
-
-- **[Softr](https://softr.io)**  
-
-  No-code client portal and internal tool builder turning Airtable, Google Sheets, HubSpot, and SQL databases into branded self-service portals with granular user permissions.
-
-
-
-- **[Noloco](https://noloco.io)**  
-
-  No-code business app and customer/partner portal builder creating tailored self-service interfaces, workflows, and role-based views atop existing business data.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Self-Service Portal (Oracle Cloud HCM & CX)](https://oracle.com)** | Enterprise employee and customer self-service suite enabling workers to manage benefits, payroll, and HR requests while giving customers 24/7 support and account portals. | Starts around **$80/employee/month** (Oracle Cloud HCM base list price; Cloud CX is quote-based) | **No self-service free trial or free tier** for Fusion Cloud SaaS apps; evaluated via sales-led demos and PoCs | **~$280B–$340B** market cap (~$67.4B annual revenue) |
+| **[ServiceNow Employee Center](https://servicenow.com)** | Unified enterprise employee self-service portal consolidating IT support, HR service delivery, workplace requests, approvals, and AI virtual agent resolution in one hub. | Starts around **$70–$200+/fulfiller/month** (median enterprise contracts ~$130,000+/yr) | **No production free trial or free tier**; free **Personal Developer Instances (PDIs)** only for learning/testing (reclaimed on inactivity) | **~$83B–$86B** market cap (~$15.4B TTM revenue) |
+| **[Atlassian Jira Service Management & Confluence](https://atlassian.com)** | Integrated IT and enterprise service desk portal backed by Confluence knowledge bases, automated approval workflows, and conversational Slack/Teams request intake. | **Standard:** **$21.50/agent/month** (Premium from $55.28/agent/month) | **Free Forever:** Up to **3 agents**, unlimited customers, **2 GB** storage, **500** automation rule runs/month | **~$32B–$36B** market cap (~$6.57B–$6.9B annual revenue) |
+| **[Zendesk Help Center (Guide & Messaging)](https://zendesk.com)** | Leading customer self-service knowledge base, community forum, and AI-powered ticket portal designed to deflect common inquiries and streamline support requests. | **Support Team:** **$19/agent/month** billed annually (**Suite Team** with Help Center from **$55/agent/month**) | **14-day free trial** (Suite Professional, no credit card required), capped at **5 team members** | **~$10.2B** take-private valuation (~$2B ARR) |
+| **[Intercom Help Center & Fin AI](https://intercom.com)** | Modern customer support portal and in-app messenger pairing structured help articles with generative AI resolution agents grounded in verified documentation. | **Essential:** **$29/seat/month** billed annually ($39/mo monthly) + **$0.99/AI resolution** | **14-day free trial** (no credit card required); **no permanent free plan** | **~$3.6B** acquisition valuation (~$400M ARR) |
+| **[Freshdesk Support Portal](https://freshworks.com)** | Customizable customer self-service portal featuring branded knowledge bases, community forums, ticket status tracking, and automated self-service bots. | **Growth:** **$19/agent/month** billed annually (Freshdesk Omni from **$29/agent/month**) | **Free Program:** Up to **2 agents** for up to **6 months**; classic email/web ticketing & basic KB only (no Omni channels) | **~$3.1B–$3.3B** market cap (NASDAQ: FRSH) |
+| **[Softr](https://softr.io)** | No-code client portal and internal tool builder turning Airtable, Google Sheets, HubSpot, and SQL databases into branded self-service portals with granular user permissions. | **Basic:** **$19–$25/month** (for custom domain and higher limits) | **Free Forever:** Up to **3 builders**, **5 app users**, **5,000** records, **500** workflow actions/month, Softr subdomain/branding | **~$54M** Series A valuation (~$8M–$10M est. ARR) |
+| **[Help Scout Docs & Beacon](https://helpscout.com)** | Clean, embeddable customer help center and contextual self-service widget (`Beacon`) surfacing relevant articles and contact forms inside web applications. | **Standard:** **$25/user/month** billed annually (+ $0.75/AI resolution) | **Free Forever:** Up to **5 users**, **1** shared inbox, **1** Docs site (up to 10 articles), **25–100 contacts/month**; **15-day** paid-plan trial | **~$24M–$38M** est. ARR ($13M–$28M total funding; private) |
+| **[Noloco](https://noloco.io)** | No-code business app and customer/partner portal builder creating tailored self-service interfaces, workflows, and role-based views atop existing business data. | **Build:** **$65–$79/month** (annual/monthly billing) | **Free Forever:** Up to **2,000** records & **50** active clients; **7–14 day free trial** of paid tiers (no card required) | **~$1.8M** est. ARR ($5.5M total funding; private) |
 
 
 
