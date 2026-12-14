@@ -1,46 +1,50 @@
-# Awesome-Customer-Employee-Self-Service-Portal
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Customer & Employee Self-Service Portals Banner" width="100%" />
+</p>
 
-## Top Customer & Employee Self-Service Portal Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Employee-Self-Service-Portal/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Employee-Self-Service-Portal?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Employee-Self-Service-Portal/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Customer & Employee Self-Service Portals
 
+> **Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+> *Focused on Customer Support Portals, Employee Service Desks (ITSM/HRSM), Self-Service Knowledge Bases, No-Code Client Portals & AI Deflection Widgets*  
+> **Last updated: December 2026**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+This repository tracks the top **SaaS platforms** and **open-source projects** for **Customer & Employee Self-Service Portals**. These tools empower external customers and internal employees to browse searchable knowledge bases, submit and track support/IT/HR tickets, manage account or payroll details, and resolve requests autonomously via conversational AI assistants without human agent bottlenecks.
 
-*Focused on Customer Support Portals, Employee Service Desks (ITSM/HRSM), Self-Service Knowledge Bases, No-Code Client Portals & AI Deflection Widgets*  
+Whether you are an IT operations leader, HR team, support engineer, or developer building a sovereign self-service stack, this guide compares enterprise **SaaS pricing, free tier limits, and company scale** alongside **open-source GitHub alternatives** ranked by community adoption.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
+- [⭐ Star History](#-star-history)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Customer & Employee Self-Service Portals**. These tools empower external customers and internal employees to browse searchable knowledge bases, submit and track support/IT/HR tickets, manage account or payroll details, and resolve requests autonomously via conversational AI assistants without human agent bottlenecks.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Customer & Employee Self-Service Software** market is estimated at **$25.8B–$30.5B in 2026** (up from ~$22B in 2025), growing at a **~19%–21% CAGR** driven by AI-powered ticket deflection, conversational virtual agents, and digital-first IT/HR service delivery.
 
-**Examples** include Oracle Self-Service Portal, ServiceNow Employee Center, Zendesk Help Center, Intercom Help Center, Freshdesk Portal, Atlassian Jira Service Management, Confluence, Help Scout, Softr, and Noloco (the category leaders). 
+The sector is **moderately concentrated** at the enterprise layer—where mega-vendors like **Oracle, ServiceNow, Atlassian, and Zendesk** capture significant share through bundled CX/ITSM suites—while remaining **highly fragmented** at the SMB and developer layers due to rapid innovation from AI-native support startups, no-code portal builders, and open-source self-hosted alternatives.
 
+---
 
+## ☁️ SaaS/Hosted Platforms
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for customer helpdesks & omnichannel portals (`Chatwoot`, `Zammad`, `Freescout`, `Peppermint`, `osTicket`, `UVdesk`), enterprise ITSM & employee service desks (`GLPI`, `iTop`), self-hosted knowledge bases & wikis (`Outline`, `BookStack`, `Wiki.js`, `Docmost`), and no-code database-to-portal builders (`Budibase`, `Appsmith`, `NocoDB`, `Baserow`) — ideal for IT operations, support leaders, HR teams, and developers building sovereign self-service portals.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+*Sorted by Company Size (Market Cap / Valuation / Revenue, descending).*
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -54,156 +58,118 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Help Scout Docs & Beacon](https://helpscout.com)** | Clean, embeddable customer help center and contextual self-service widget (`Beacon`) surfacing relevant articles and contact forms inside web applications. | **Standard:** **$25/user/month** billed annually (+ $0.75/AI resolution) | **Free Forever:** Up to **5 users**, **1** shared inbox, **1** Docs site (up to 10 articles), **25–100 contacts/month**; **15-day** paid-plan trial | **~$24M–$38M** est. ARR ($13M–$28M total funding; private) |
 | **[Noloco](https://noloco.io)** | No-code business app and customer/partner portal builder creating tailored self-service interfaces, workflows, and role-based views atop existing business data. | **Build:** **$65–$79/month** (annual/monthly billing) | **Free Forever:** Up to **2,000** records & **50** active clients; **7–14 day free trial** of paid tiers (no card required) | **~$1.8M** est. ARR ($5.5M total funding; private) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub Stars (descending).*
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Fair-code workflow automation platform for orchestrating self-service ticket triage, manager approval routing in Slack/Teams, and HRIS/CRM status syncs.
 
+- **[Open WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+  Extensible, self-hosted AI interface with built-in RAG support for deploying internal employee AI assistants and self-service knowledge chatbots.
 
-- **[Chatwoot](https://github.com)**  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source Airtable alternative that turns any SQL database into a smart spreadsheet with shared views and forms for lightweight self-service portals.
 
-  Leading open-source customer engagement suite featuring an embeddable live-chat widget, a self-service Help Center portal, omnichannel inbox, and AI bot integrations.
-
-
-
-- **[Zammad](https://github.com)**  
-
-  Modern, web-based open-source helpdesk and customer support system offering a built-in customer self-service portal, knowledge base, ticket tracking, and LDAP/SSO auth.
-
-
-
-- **[GLPI](https://github.com)**  
-
-  Comprehensive open-source IT Service Management (ITSM) and asset management platform with a dedicated Employee Self-Service portal for IT tickets, hardware requests, and FAQs.
-
-
-
-- **[FreeScout](https://github.com)**  
-
-  Lightweight, self-hosted Help Scout and Zendesk alternative built on PHP/Laravel with modules for an end-user customer portal and public knowledge base.
-
-
-
-- **[Outline](https://github.com)**  
-
-  Fast, collaborative open-source team wiki and knowledge base featuring real-time multiplayer editing, public/private sharing, and Slack/OIDC integrations for internal employee portals.
-
-
-
-- **[BookStack](https://github.com)**  
-
-  Simple, self-hosted documentation and knowledge base platform organizing customer guides and employee handbooks into intuitive Books, Chapters, and Pages.
-
-
-
-- **[Wiki.js](https://github.com)**  
-
-  Modern, extensible open-source wiki engine built on Node.js supporting Markdown, Git storage sync, granular role permissions, and public customer documentation portals.
-
-
-
-- **[UVdesk](https://github.com)**  
-
-  Open-source e-commerce and SaaS helpdesk platform bundling a branded customer ticketing portal, knowledge base builder, and order-verification plugins.
-
-
-
-- **[osTicket](https://github.com)**  
-
-  Battle-tested open-source support ticketing system providing a customizable web portal where customers and employees log, update, and track support tickets.
-
-
-
-- **[Peppermint](https://github.com)**  
-
-  Clean, modern open-source ticket management and helpdesk portal built with TypeScript, Next.js, and PostgreSQL for streamlined internal IT and customer support.
-
-
-
-- **[iTop (Combodo)](https://github.com)**  
-
-  ITIL-compliant open-source ITSM and CMDB platform featuring a customizable employee self-service portal for incident reporting, service catalog requests, and approvals.
-
-
-
-- **[ERPNext (Frappe Employee & Customer Portal)](https://github.com)**  
-
-  Full-featured open-source ERP providing built-in self-service web portals for employees (leave, expense claims, payslips) and customers (orders, invoices, support issues).
-
-
-
-- **[Odoo (Helpdesk, Knowledge & Customer Portal)](https://github.com)**  
-
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite offering an integrated `/my` self-service portal for customer tickets, project tasks, invoices, subscriptions, and employee HR requests.
 
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+  Modern open-source community forum platform widely deployed as a peer-to-peer customer self-service community, Q&A hub, and product feedback portal.
 
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP providing built-in self-service web portals for employees (leave, expense claims, payslips) and customers (orders, invoices, support issues).
 
-- **[Budibase](https://github.com)** & **[Appsmith](https://github.com)**  
+- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Fast, collaborative open-source knowledge base and wiki built for teams to publish internal employee handbooks and public customer help centers.
 
-  Open-source low-code portal builders (strong alternatives to Softr/Noloco) for turning PostgreSQL, MySQL, and REST APIs into authenticated client and employee portals.
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+  Leading open-source customer engagement suite featuring an embeddable live-chat widget, a self-service Help Center portal, omnichannel inbox, and AI bot integrations.
 
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+  Open-source low-code platform for building custom internal tools, employee self-service dashboards, and authenticated customer portals atop databases and APIs.
 
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  Enterprise-grade open-source Identity and Access Management (IAM) providing unified SSO (OIDC/SAML) and self-service account/password/MFA management portals.
 
-- **[Baserow](https://github.com)** & **[NocoDB](https://github.com)**  
+- **[Onyx (formerly Danswer)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+  Open-source enterprise AI search and RAG platform connecting to Slack, Confluence, Google Drive, and wikis for instant employee & customer self-service answers.
 
-  Open-source no-code database platforms featuring visual Application Builders and shared form/grid views for building lightweight self-service portals without coding.
+- **[Wiki.js](https://github.com/requarks/wiki)** [![GitHub stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
+  Modern, extensible open-source wiki engine built on Node.js supporting Markdown, Git storage sync, granular role permissions, and public customer documentation portals.
 
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+  Open-source low-code portal builder (strong alternative to Softr/Noloco) for turning PostgreSQL, MySQL, and REST APIs into authenticated client and employee portals.
 
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  Flexible open-source identity provider offering self-service user enrollment, password/MFA resets, and unified SSO across customer and employee portals.
 
-- **[Docmost](https://github.com)**  
-
+- **[Docmost](https://github.com/docmost/docmost)** [![GitHub stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
   Self-hosted collaborative wiki and knowledge portal offering real-time multiplayer editing, nested spaces, permissions, and built-in diagramming.
 
+- **[UVdesk](https://github.com/uvdesk/community-skeleton)** [![GitHub stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
+  Open-source e-commerce and SaaS helpdesk platform bundling a branded customer ticketing portal, knowledge base builder, and order-verification plugins.
 
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+  Simple, self-hosted documentation platform organizing content into Books, Chapters, and Pages—ideal for employee onboarding and customer self-service manuals.
 
-- **[Flarum](https://github.com)** & **[Discourse](https://github.com)**  
+- **[Flarum](https://github.com/flarum/flarum)** [![GitHub stars](https://img.shields.io/github/stars/flarum/flarum?style=social&color=white)](https://github.com/flarum/flarum/stargazers)  
+  Lightweight, extensible open-source forum software great for building fast customer Q&A communities and peer-to-peer support portals.
 
-  Modern open-source community forum platforms widely deployed as peer-to-peer customer self-service communities, Q&A hubs, and product feedback portals.
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source experience management platform for embedding targeted CSAT/NPS micro-surveys and self-service feedback widgets inside portals.
 
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+  Comprehensive open-source IT Service Management (ITSM) and asset management platform with a dedicated Employee Self-Service portal for IT tickets, hardware requests, and FAQs.
 
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+  Modern, web-based open-source helpdesk and customer support system offering a built-in customer self-service portal, knowledge base, ticket tracking, and LDAP/SSO auth.
 
-### Additional Strong Open-Source Options
+- **[FreeScout](https://github.com/freescout-help-desk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+  Lightweight, self-hosted PHP/Laravel helpdesk and shared inbox (open-source Help Scout alternative) with modules for customer portals and knowledge bases.
 
+- **[osTicket](https://github.com/osTicket/osTicket)** [![GitHub stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+  Battle-tested open-source support ticketing system providing a customizable web portal where customers and employees log, update, and track support tickets.
 
+- **[Peppermint](https://github.com/Peppermint-Lab/peppermint)** [![GitHub stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
+  Clean, modern open-source ticket management and helpdesk portal built with TypeScript, Next.js, and PostgreSQL for streamlined internal IT and customer support.
 
-- **[Danswer / Onyx](https://github.com)** and **[Open-WebUI](https://github.com)** for adding RAG-powered AI self-service chatbots trained on internal wikis, PDFs, and help articles.
+- **[iTop (Combodo)](https://github.com/Combodo/iTop)** [![GitHub stars](https://img.shields.io/github/stars/Combodo/iTop?style=social&color=white)](https://github.com/Combodo/iTop/stargazers)  
+  ITIL-compliant open-source ITSM and CMDB platform featuring a customizable employee self-service portal for incident reporting, service catalog requests, and approvals.
 
-- **[Keycloak](https://github.com)** and **[Authentik](https://github.com)** for unified SSO (OIDC/SAML), magic-link logins, and self-service password/MFA resets across portals.
+> 💡 **Reference Stack**: Combine **Chatwoot / Zammad** (support & live chat portal), **GLPI** (employee IT service catalog), **Outline / BookStack** (knowledge base), **Onyx** (AI self-service deflection), and **Keycloak** (SSO & self-service identity) for a sovereign Customer & Employee Self-Service Portal stack.
 
-- **[Formbricks](https://github.com)** for embedding targeted CSAT/NPS micro-surveys and self-service feedback widgets inside portals.
+---
 
-- **[n8n](https://github.com)** for automating self-service ticket triage, manager approval routing in Slack/Teams, and HRIS/CRM status syncs.
-
-- Many community **Docusaurus / VitePress + Meilisearch / Typesense** instant-search documentation portals for developer-facing self-service hubs.
-
-
-
-**Frameworks for building custom systems**: Combine **Chatwoot / Zammad** (support & live chat portal), **GLPI** (employee IT service catalog), **Outline / BookStack** (knowledge base), **Onyx** (AI self-service deflection), and **Keycloak** (SSO & self-service identity) for a sovereign Customer & Employee Self-Service Portal stack.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
+## 💖 Support
 
+Thank you for exploring this curated list! If you found it helpful:
 
-Star the repo if you find it useful!
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own self-service stack
+- 📢 **Share** it with your IT, HR, or Customer Support teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance
 
+---
 
+## ⭐ Star History
 
-## Disclaimer
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Customer-Employee-Self-Service-Portal&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Customer-Employee-Self-Service-Portal&type=date&legend=top-left)
 
+---
 
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Customer and employee self-service portals expose account records, HR data, and support histories; enforce strong tenant isolation, RBAC/row-level permissions, SSO/MFA, and rate limiting on public endpoints.
